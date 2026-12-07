@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>cz.zcu.kiv</groupId>
@@ -112,7 +112,7 @@
         <dependency>
             <groupId>org.xhtmlrenderer</groupId>
             <artifactId>flying-saucer-pdf</artifactId>
-            <version>10.7.0</version>
+            <version>10.8.0</version>
             <scope>compile</scope>
         </dependency>
         <!-- profile pictures: resizing with EXIF orientation, WebP decoding -->

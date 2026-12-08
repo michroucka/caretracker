@@ -13,21 +13,21 @@
     "coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@tabler/icons-react": "^3.53.0",
+    "@tabler/icons-react": "^3.55.0",
     "@tailwindcss/vite": "^4.3.5",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
-    "maplibre-gl": "^6.20.0",
+    "maplibre-gl": "^6.21.0",
     "motion": "^12.43.0",
-    "radix-ui": "^1.8.1",
+    "radix-ui": "^1.8.2",
     "react": "^19.3.1",
     "react-day-picker": "^10.0.2",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
-    "recharts": "^3.11.2",
+    "recharts": "^3.11.3",
     "sonner": "^2.0.8",
-    "tailwind-merge": "^3.7.1",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.1.13",
     "tw-animate-css": "^1.4.0"
   },
@@ -36,10 +36,10 @@
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.13",
+    "@testing-library/user-event": "^14.6.14",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.16.0",
     "eslint-plugin-react-hooks": "^7.1.1",
@@ -47,7 +47,7 @@
     "globals": "^16.4.0",
     "jsdom": "^31.0.1",
     "msw": "^2.15.0",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.0"
   }
 }
